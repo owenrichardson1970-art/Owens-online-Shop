@@ -161,6 +161,7 @@
         // DISCOUNT VARIABLES
 
         let discountPercentage = 0;
+        let specialMultiplier = 1;
 
 
         // ADD A NEW PRODUCT ROW
@@ -275,7 +276,7 @@ products.forEach(product => {
 
             else if (code === "IAN50") {
 
-                discountPercentage = 50;
+                specialMultiplier = 0.5;
 
                 message.textContent =
                     "IAN50 applied - 50% OFF!";
